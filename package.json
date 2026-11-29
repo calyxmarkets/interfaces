@@ -1,0 +1,24 @@
+{
+  "name": "@calyx/interfaces",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "ABIs, addresses and TypeScript exports for Calyx Shield on Robinhood Chain (4663)",
+  "license": "MIT",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "files": [
+    "src",
+    "abi",
+    "deployments"
+  ],
+  "exports": {
+    ".": "./src/index.ts",
+    "./abi/*": "./abi/*",
+    "./deployments/*": "./deployments/*"
+  },
+  "homepage": "https://calyx.markets",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/calyxmarkets/interfaces"
+  }
+}
