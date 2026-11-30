@@ -2,7 +2,7 @@
   "name": "@calyx/interfaces",
   "version": "1.0.0",
   "type": "module",
-  "description": "ABIs, addresses and TypeScript exports for Calyx Shield on Robinhood Chain (4663)",
+  "description": "ABIs, addresses and TypeScript exports for Calyx Shield and Privacy Baskets on Robinhood Chain (4663)",
   "license": "MIT",
   "main": "src/index.ts",
   "types": "src/index.ts",
