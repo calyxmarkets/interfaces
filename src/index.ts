@@ -1,4 +1,4 @@
-// Calyx on Robinhood Chain (4663): Shield and Privacy Baskets addresses and ABIs.
+// Calyx on Robinhood Chain (4663): Shield, Private Perps and Privacy Baskets addresses and ABIs.
 import CalyxShieldPoolAbi from "../abi/CalyxShieldPool.json" with { type: "json" };
 import CalyxShieldExecutorAbi from "../abi/CalyxShieldExecutor.json" with { type: "json" };
 import JoinSplitVerifierAbi from "../abi/JoinSplitVerifier.json" with { type: "json" };
@@ -6,6 +6,9 @@ import PrivacyVaultAbi from "../abi/PrivacyVault.json" with { type: "json" };
 import PrivacyBasketAbi from "../abi/PrivacyBasket.json" with { type: "json" };
 import PrivacyBasketFactoryAbi from "../abi/PrivacyBasketFactory.json" with { type: "json" };
 import PublicBasketCreatorAbi from "../abi/PublicBasketCreator.json" with { type: "json" };
+import CalyxPrivatePerpsAbi from "../abi/CalyxPrivatePerps.json" with { type: "json" };
+import PerpBatchVerifierAbi from "../abi/PerpBatchVerifier.json" with { type: "json" };
+import PerpCloseVerifierAbi from "../abi/PerpCloseVerifier.json" with { type: "json" };
 
 export const CHAIN_ID = 4663 as const;
 export const DEPLOY_BLOCK = 125950159n;
@@ -29,7 +32,22 @@ export const external = {
 export const abis = {
   CalyxShieldPool: CalyxShieldPoolAbi, CalyxShieldExecutor: CalyxShieldExecutorAbi, JoinSplitVerifier: JoinSplitVerifierAbi,
   PrivacyVault: PrivacyVaultAbi, PrivacyBasket: PrivacyBasketAbi, PrivacyBasketFactory: PrivacyBasketFactoryAbi, PublicBasketCreator: PublicBasketCreatorAbi,
+  CalyxPrivatePerps: CalyxPrivatePerpsAbi, PerpBatchVerifier: PerpBatchVerifierAbi, PerpCloseVerifier: PerpCloseVerifierAbi,
 };
+
+/** Private Perps on Robinhood Chain (4663). Markets are listed in this order (market id = index). */
+export const privatePerps = {
+  deployBlock: 127471551n,
+  CalyxPrivatePerps: "0x740297941f1efc0c102D62a9beb01576F73D80E6",
+  PerpBatchVerifier: "0x225f1E3191629d82FdA612a9431e285dAB995A68",
+  PerpCloseVerifier: "0xbC22520df7049E3A48cC4F8619213f2630922713",
+  /** Settles batches and relays orders; order payloads are encrypted to operatorKey (BabyJubJub, packed). */
+  operator: "0xd91E3081Db41B71eF8380E12F7CAcD67849002E8",
+  operatorKey: "0x74d2e08e6625c409d05aaf6b8191780b385f9d9bb9ee7ca15a7d983f5b967d8d",
+  markets: ["ETH", "NVDA", "TSLA", "AAPL", "SPY", "QQQ"],
+} as const;
+
+export const PP_OPERATOR_URL = "https://perps.calyx.markets/v1/private-perps";
 /** Privacy Baskets on Robinhood Chain (4663). */
 export const privacyBaskets = {
   deployBlock: 126450546n,

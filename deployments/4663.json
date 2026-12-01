@@ -40,5 +40,21 @@
       "CSAFE": "0x00008406a79422289811CFFE9173697244d9CaC5",
       "CDISR": "0x43Bc4e2841109aB5465827d92707502464638360"
     }
+  },
+  "privatePerps": {
+    "deployBlock": 127471551,
+    "CalyxPrivatePerps": "0x740297941f1efc0c102D62a9beb01576F73D80E6",
+    "PerpBatchVerifier": "0x225f1E3191629d82FdA612a9431e285dAB995A68",
+    "PerpCloseVerifier": "0xbC22520df7049E3A48cC4F8619213f2630922713",
+    "operator": "0xd91E3081Db41B71eF8380E12F7CAcD67849002E8",
+    "operatorKey": "0x74d2e08e6625c409d05aaf6b8191780b385f9d9bb9ee7ca15a7d983f5b967d8d",
+    "markets": [
+      "ETH",
+      "NVDA",
+      "TSLA",
+      "AAPL",
+      "SPY",
+      "QQQ"
+    ]
   }
 }
